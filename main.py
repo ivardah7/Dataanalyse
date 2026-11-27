@@ -1,7 +1,14 @@
 import diagram 
 import data
+import statistics
 
-my_data = data.create_data() 
-print(my_data)
+prices = data.create_data() 
 
-diagram.show_histogram(my_data) 
+average, middle = statistics.analyze_prices(prices)
+
+print("Priser", prices)
+print("Medelvärde", average)
+print("Median", middle)
+
+
+diagram.show_histogram(prices) 
